@@ -1,0 +1,4 @@
+:root {
+    --lau-primary: oklch(43.83% 0.086 170.39);
+    --Dash-Fill-Interactive-Strong: var(--lau-primary);
+}

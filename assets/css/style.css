@@ -1,0 +1,246 @@
+body {
+    font-family: "PT Sans", sans-serif;
+    background-color: #F9FAFB;
+}
+
+h3 {
+    letter-spacing: 0.23rem;
+}
+
+p {
+    color: #555555;
+    line-height: 1.5;
+    letter-spacing: .25px;
+    word-wrap: break-word;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.title {
+    font-family: "Bree Serif", serif;
+}
+
+.bg-white {
+    background-color: #fff;
+}
+
+.p-0 {
+    padding: 0px;
+}
+
+.app__container {
+    margin: 0% 3% 3% 3%;
+}
+
+.app__banner {
+    padding: 30px 0 0 0;
+}
+
+.logo {
+    width: 210px;
+    height: 87px;
+}
+
+.app__header {
+    display: flex;
+}
+
+.app__dropdown {
+    padding: 15px 0;
+}
+
+#chem_dropdown {
+    width: 100%;
+}
+
+#chem_dropdown .dash-dropdown-value-item, #chem_dropdown .dash-dropdown-placeholder {
+    font-weight: 500;
+    font-size: 1.5rem;
+    text-transform: none;
+}
+
+.dash-dropdown-wrapper {
+    width: 100%;
+}
+
+.app__content {
+    margin-top: 20px;
+    padding: 0px;
+}
+
+#chem_name {
+    font-size: 1.2em;
+    padding-top: 15px;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.chem__img__container {
+    display: flex;
+    justify-content: center;
+}
+
+.radio__labels {
+    display: inline;
+    padding-right: 10px;
+}
+
+.radio__input {
+    margin-right: 5px;
+}
+
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    padding: 15px;
+    border-radius: 0.75rem;
+}
+
+.table__container {
+    /* box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24); */
+    /* margin-top: 25px;*/
+    border-radius: 0.75rem;
+    width: 100%;
+}
+
+.table__container td {
+    padding-bottom: 20px;
+}
+
+.table__container small {
+    font-size: 12px;
+    color: #cdcdcd;
+}
+
+.table__container tr:last-child td {
+    border: none;
+}
+
+.table__container tr:nth-child(odd) {
+    background: #FFF;
+}
+
+.table__container img {
+    height: 70%;
+    width: auto;
+}
+
+.table__container a {
+
+}
+
+.table__container a:hover {
+    opacity: 0.6;
+}
+
+[data-radix-popper-content-wrapper] {
+    position: absolute !important;
+    top: 40px !important;
+    transform: none !important;
+    width: 100%;
+    min-width: unset !important;
+}
+
+[data-radix-popper-content-wrapper] .dash-dropdown-content {
+    max-width: 100%;
+    max-height: min(500px, calc(100vh - 600px)) !important;
+}
+
+/* LAU should add this lol */
+::selection {
+    background: var(--lau-primary);
+    color: white;
+}
+
+.graph-table {
+    display: flex;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+#table-container {
+    padding-right: 25px;
+}
+
+@media only screen and (max-width: 981px) {
+    .graph-table {
+        flex-direction: column-reverse;
+    }
+
+    #table-container {
+        width: 100%;
+        display: block;
+        padding-right: 0;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+
+    .app__header span {
+        font-size: 12px;
+    }
+
+    .app__banner {
+        justify-content: center;
+    }
+
+    .radio__group {
+        display: flex;
+        justify-content: center;
+        font-size: 12px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .container.inside {
+        width: 100%;
+    }
+
+    .chem__desc__container {
+        text-align: center;
+    }
+
+    .chem__img {
+        padding-top: 30px;
+    }
+
+    table thead {
+        border: none;
+        clip: rect(0 0 0 0);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+    }
+
+    table tr {
+        display: block;
+    }
+
+    table td {
+        border: none;
+        display: block;
+        text-align: center;
+    }
+
+    table td:first-child {
+        padding: 35px 15px 12px 15px;
+    }
+
+    table td:last-child {
+        padding: 15px 15px 35px 15px;
+    }
+}
+
